@@ -2,7 +2,7 @@
 <h1 dir="auto">🇺🇸 / 🇵🇱 C5ISR Tactical Node — Mechanical Enclosure (Rev 1.2)</h1>
 </div>
 
-This directory contains the production-ready 2D CAM laser cutting vector profiles and mechanical specifications for the ruggedized, outdoor C5ISR acoustic/optical observation node enclosure.
+This directory contains production-ready 2D CAM laser cutting vector profiles and mechanical specifications for the ruggedized, outdoor C5ISR acoustic/optical observation node enclosure, and prospectively — after power consumption verification and measurements — WiGLE radio scanning as well.
 
 👉 **[REGISTRATION](https://officina-ferraria.github.io/OFFICINA-FERRARIA/#Rejestracja)**
 
@@ -12,7 +12,7 @@ This directory contains the production-ready 2D CAM laser cutting vector profile
 <div dir="auto">
 <h1 dir="auto">🇵🇱 Węzeł Taktyczny C5ISR — Obudowa Mechaniczna (Rev 1.2)</h1>
 </div>
-Ten katalog zawiera gotowe do produkcji profile wektorowe CAM 2D do cięcia laserowego oraz specyfikacje mechaniczne dla wzmocnionej, zewnętrznej obudowy węzła obserwacji akustyczno-optycznej C5ISR.
+Ten katalog zawiera gotowe do produkcji profile wektorowe CAM 2D do cięcia laserowego oraz specyfikacje mechaniczne dla wzmocnionej, zewnętrznej obudowy węzła obserwacji akustyczno-optycznej C5ISR, a docelowo — po zweryfikowaniu i pomiarach zużycia energii — również skanowanie radiowe WiGLE.
 <br><br>
 
 👉 **[REJESTRACJA](https://officina-ferraria.github.io/OFFICINA-FERRARIA/#Rejestracja)**
@@ -51,7 +51,7 @@ To automatically add the quoted enclosure components to your cart, click the **O
 >```
 >
 > **Why is this important?**
-> - The servo cutout was shifted by 10 mm to align the MG996R drive axis with the M8 rod in the F608 bearing, and 4× M3 servo mounting holes (`49.5 × 10 mm` pitch) were added.
+> - The servo cutout was shifted by 10 mm to align the MG996R drive axis with the M8 axis/threaded tube in the F608 bearing, and 4× M3 servo mounting holes (`49.5 × 10 mm` pitch) were added.
 > - Added 4× M3 corner holes to the rear optical wall, enlarged and offset the bottom PG-13.5 gland cutout (`Ø22 mm`), and relocated the upper ePTFE acoustic membrane cutout to the left side wall (`175 mm` from bottom) to align with the top microphone of the Galaxy XCover 5.
 > - **Keep offcuts:** Do not discard cutouts from the servo slot (2× U-shaped smartphone retention clips), heatsink window (12× `15 × 15 mm` mandatory structural bonding blocks), or the `120 × 8 mm` strip below the servo shelf (8× `15 × 8 mm` spacer blocks).
 <br>
@@ -73,23 +73,24 @@ To automatically add the quoted enclosure components to your cart, click the **O
 
 | Qty | Item | Unit Price (PLN) | Total (PLN) | Total (USD) | Total (EUR) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | M8 Zinc-Plated Threaded Rod (AZME) | 4.98 zł | 4.98 zł | $1.23 | €1.12 |
+| 1 | M8 Threaded Tube (for 24h rotational/fixed/PV nodes; routes flexible silicone wires along the axis — workshop stock) | 0.00 zł | 0.00 zł | $0.00 | €0.00 |
+| 1 | M8 Zinc-Plated Threaded Rod (AZME — optional for bottom powerbank-fed short field deployments) | 4.98 zł | 4.98 zł | $1.23 | €1.12 |
 | 2 | M8 Self-Locking Hex Nut (DIN 985) | 0.68 zł | 1.36 zł | $0.33 | €0.30 |
 | 1 | Cable Gland PG-13.5 (IP68) | 3.98 zł | 3.98 zł | $0.98 | €0.89 |
 | 1 | Dragon IPA Cleaner Spray (Isopropanol) | 21.98 zł | 21.98 zł | $5.41 | €4.93 |
-| 1 | Dragon Distal 5-min Epoxy Adhesive (6 ml — **25 ml syringe recommended**) | 5.00 zł | 5.00 zł | $1.23 | €1.12 |
+| 1 | Dragon Distal 5-min Epoxy Adhesive (6 ml) | 5.00 zł | 5.00 zł | $1.23 | €1.12 |
 | 1 | Painter's Masking Tape (24 mm × 50 m, joint alignment) | 4.98 zł | 4.98 zł | $1.23 | €1.12 |
 | 1 set | M3 Brass Hex Standoff Kit (`Aoqdqdqd 120 pcs`: `M3×20+6`, `M3×15+6`, `M3×10`, `M3×20`, `M3×6` screws — workshop stock) | 0.00 zł | 0.00 zł | $0.00 | €0.00 |
-| 6 pcs | Steel Nails from Fiber-Optic Cable Clips (for 6-arm servo horn → M8 hex nut coupler — workshop stock) | 0.00 zł | 0.00 zł | $0.00 | €0.00 |
-| **-** | **SUBTOTAL (HARDWARE & CONSUMABLES)** | **-** | **45.76 zł** | **$11.27** | **€10.26** |
-| **-** | **GRAND TOTAL PAID** | **-** | **252.02 zł** | **$62.07** | **€56.51** |
+| 6 pcs | Steel Nails from Fiber-Optic Cable Clips (for 6-arm servo horn → M8 axis/nut coupler — workshop stock) | 0.00 zł | 0.00 zł | $0.00 | €0.00 |
+| **-** | **SUBTOTAL (HARDWARE & CONSUMABLES)** | **-** | **42.28 zł** | **$10.41** | **€9.48** |
+| **-** | **GRAND TOTAL PAID** | **-** | **248.54 zł** | **$61.21** | **€55.73** |
 
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
 
 Kluczowe podzespoły sprzętowe dla tego węzła zostały pomyślnie zamówione i opłacone. W ramach pełnej transparentności finansowej projektu, surowe pliki PDF potwierdzające transakcję i wydatki zostały opublikowane bezpośrednio w tym repozytorium:
-- 📄 [Kamami_2026-11-07.pdf](./Kamami_2026-11-07.pdf) - Potwierzenie zamówienia.
+- 📄 [Kamami_2026-11-07.pdf](./Kamami_2026-11-07.pdf) - Potwierdzenie zamówienia.
 - 📄 [statement_202631200044149.pdf](./statement_202631200044149.pdf) - Wyciąg płatności z konta Paysafecard.
 
 Elementy mechaniczne obudowy zostały wycenione i wyprodukowane przez PlasticExpress. W ramach pełnej transparentności finansowej, dokumenty produkcyjne i transakcyjne są dostępne poniżej:
@@ -114,7 +115,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 >```
 >
 > **Dlaczego to ważne?**
-> - Otwór na serwo MG996R został przesunięty o 10 mm, aby oś napędu idealnie zgadzała się z prętem M8 umieszczonym w łożysku F608, oraz dodano 4 otwory montażowe M3 (`49,5 × 10 mm`).
+> - Otwór na serwo MG996R został przesunięty o 10 mm, aby oś napędu idealnie zgadzała się z osią M8 / rurką gwintowaną w łożysku F608, oraz dodano 4 otwory montażowe M3 (`49,5 × 10 mm`).
 > - Dodano 4 narożne otwory M3 w tylnej ściance optycznej, powiększono i przesunięto otwór dławnicy PG-13,5 (`Ø22 mm`) pod przednią ściankę oraz przeniesiono górną membranę akustyczną ePTFE na lewą ściankę boczną (`175 mm` od dołu) na wysokość górnego mikrofonu Galaxy XCover 5.
 > - **Zachowanie odpadów:** Prośba o niewyrzucanie wyciętych elementów z otworu serwa (2× chwytak U pod smartfon), okna radiatora (12× obowiązkowe kostki konstrukcyjne `15 × 15 mm`) oraz paska `120 × 8 mm` spod półki (8× klocek dystansowy `15 × 8 mm`).
 
@@ -135,16 +136,17 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 
 | Ilość | Pozycja | Cena jedn. (PLN) | Suma (PLN) | Suma (USD) | Suma (EUR) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | Pręt gwintowany ocynkowany M8 (AZME) | 4,98 zł | 4,98 zł | $1.23 | €1.12 |
+| 1 | Rurka gwintowana M8 (do węzłów 24h z rotacją / zasilaniem stałym / PV; przepust na giętkie przewody silikonowe w osi — zapas własny) | 0,00 zł | 0,00 zł | $0.00 | €0.00 |
+| 1 | Pręt gwintowany ocynkowany M8 (AZME — opcjonalnie pod dolne zasilanie z powerbanku na krótsze akcje w terenie) | 4,98 zł | 4,98 zł | $1.23 | €1.12 |
 | 2 | Nakrętka sześciokątna M8 samohamowna (DIN 985) | 0,68 zł | 1,36 zł | $0.33 | €0.30 |
 | 1 | Dławik kablowy z gwintem PG-13,5 (IP68) | 3,98 zł | 3,98 zł | $0.98 | €0.89 |
 | 1 | Dragon IPA Cleaner Spray (izopropanol do odtłuszczania) | 21,98 zł | 21,98 zł | $5.41 | €4.93 |
-| 1 | Klej epoksydowy Dragon Distal 5 min (6 ml — **zalecana strzykawka 25 ml**) | 5,00 zł | 5,00 zł | $1.23 | €1.12 |
+| 1 | Klej epoksydowy Dragon Distal 5 min (6 ml) | 5,00 zł | 5,00 zł | $1.23 | €1.12 |
 | 1 | Taśma malarska 24 mm × 50 m (pozycjonowanie ścianek) | 4,98 zł | 4,98 zł | $1.23 | €1.12 |
 | 1 kpl. | Zestaw mosiężnych tulei dystansowych M3 (`Aoqdqdqd 120 szt.`: `M3×20+6`, `M3×15+6`, `M3×10`, `M3×20`, śruby `M3×6` — zapas własny) | 0,00 zł | 0,00 zł | $0.00 | €0.00 |
 | 6 szt. | Gwoździki z uchwytów do przewodów światłowodowych (blokada nakrętki M8 w 6-ramiennym orczyku — zapas własny) | 0,00 zł | 0,00 zł | $0.00 | €0.00 |
-| **-** | **SUMA CZĘŚCIOWA (ELEMENTY ZŁĄCZNE I CHEMIA)** | **-** | **45,76 zł** | **$11.27** | **€10.26** |
-| **-** | **ZAPŁACONO W SUMIE** | **-** | **252,02 zł** | **$62.07** | **€56.51** |
+| **-** | **SUMA CZĘŚCIOWA (ELEMENTY ZŁĄCZNE I CHEMIA)** | **-** | **42,28 zł** | **$10.41** | **€9.48** |
+| **-** | **ZAPŁACONO W SUMIE** | **-** | **248,54 zł** | **$61.21** | **€55.73** |
 
 </details>
 
@@ -181,7 +183,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 | Parameter | Specification | Notes |
 | :--- | :--- | :--- |
 | **Material** | PMMA GS (Cast Acrylic / Plexiglas) | **Cast only.** Do not substitute with extruded (XT) acrylic due to chemical solvent crazing and thermal stress cracking. |
-| **Sheet Thickness** | 4.0 mm ($\pm 0.3$ mm tolerance) | Structural walls, top/bottom bulkheads, internal servo partition shelf, and laser-cut offcut clips/blocks. |
+| **Sheet Thickness** | 4.0 mm ($\pm 0.3$ mm tolerance) | Structural walls, top/bottom bulkheads, shortened servo partition shelf (for 4 mm side walls), and laser-cut offcut clips/blocks. |
 | **Color / Finish** | Optically clear (high transmission) | Ensures unhindered optical path for primary (East-facing) and front (West-facing) image sensors. |
 | **Kerf Compensation** | Nominal: 0.15 – 0.20 mm | Integrated in vector stroke paths; smartphone retention clips include +0.8 mm nominal clearance (10.0 mm slot for 9.2 mm device thickness). |
 
@@ -192,7 +194,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 | Parametr | Specyfikacja | Uwagi |
 | :--- | :--- | :--- |
 | **Materiał** | PMMA GS (Szkło akrylowe wylewane / Plexiglas) | **Tylko wylewane.** Nie zastępować akrylem wytłaczanym (XT) ze względu na ryzyko mikropęknięć od rozpuszczalników i naprężeń termicznych. |
-| **Grubość Arkusza** | 4,0 mm (tolerancja $\pm 0,3$ mm) | Ściany konstrukcyjne, górne/dolne grodzie, wewnętrzna półka na serwo oraz chwytaki i klocki wycinane z odpadów. |
+| **Grubość Arkusza** | 4,0 mm (tolerancja $\pm 0,3$ mm) | Ściany konstrukcyjne, górne/dolne grodzie, skrócona wewnętrzna półka na serwo (pod ścianki 4 mm) oraz chwytaki i klocki wycinane z odpadów. |
 | **Kolor / Wykończenie** | Optycznie przezroczysty (wysoka transmisja) | Zapewnia niezakłóconą ścieżkę optyczną dla głównego aparatu (sektor wschodni) oraz przedniej kamery (sektor zachodni). |
 | **Kompensacja Rzazu** | Nominalnie: 0,15 – 0,20 mm | Zintegrowana w ścieżkach wektorowych; chwytaki smartfona uwzględniają +0,8 mm luzu nominalnego (szczelina 10,0 mm dla grubości telefonu 9,2 mm). |
 
@@ -204,9 +206,9 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 <h2 dir="auto">🇺🇸 / 🇵🇱 3. Mechanical Interface & Features / Interfejs Mechaniczny</h2>
 </div>
 
--   **Primary Suspension (Top Plate):** Center cut-out (`Ø22 mm`) designed for an integrated F608 flanged bearing carrying an M8 structural threaded rod / dynamic pivot axis. *(Note: During initial bench prototyping prior to F608 bearing delivery, IP68 cable glands were utilized strictly as temporary axial alignment guides to stabilize the M8 rod.)*
--   **Zero-Backlash Servo-to-M8 Shaft Coupling (6-Arm Horn + Hex Nut):** The MG996R servo uses its standard **6-arm horn** paired directly with a standard **M8 hex nut** (6 flat faces) threaded onto the M8 rod and locked with a counter-nut. Six steel nails salvaged from fiber-optic cable clips are press-fitted tightly into the inner holes of all 6 horn arms — each nail braces flush against one of the 6 flat faces of the M8 nut, forming a rigid, zero-backlash mechanical torque coupler without requiring a custom machined adapter.
--   **Internal Drive Partition & Smartphone Retention:** Direct cut-out for MG996R metal-gear servo with 4× M3 mounting holes (`49.5 × 10 mm` pitch). Two U-shaped retention clips (`20 × 20.5 mm`, `10 × 13.5 mm` slot) cut from the servo slot offcut are bonded under the servo body to slide onto the top edge of the smartphone.
+-   **Primary Suspension & Axis Options (Top Plate):** Center cut-out (`Ø22 mm`) for an integrated F608 flanged bearing carrying either an **M8 threaded tube** (routes flexible silicone wires along the axis to relieve servo stress and simplify pack swaps for 24h rotational/fixed/PV nodes) or an **optional solid M8 threaded rod** (retained for bottom powerbank-fed setups on shorter field deployments). *(Note: During initial bench prototyping prior to F608 bearing delivery, IP68 cable glands served strictly as temporary axial alignment guides.)*
+-   **Zero-Backlash Servo-to-Axis Shaft Coupling (6-Arm Horn + Hex Nut):** The MG996R servo uses its standard **6-arm horn** paired directly with a standard **M8 hex nut** (6 flat faces) locked on the M8 axis/tube. Six steel nails salvaged from fiber-optic cable clips are press-fitted tightly into the inner holes of all 6 horn arms — each nail braces flush against one of the 6 flat faces of the M8 nut, forming a rigid, zero-backlash mechanical torque coupler without requiring a custom machined adapter.
+-   **Internal Drive Partition & Smartphone Retention:** Shortened partition shelf accommodating 4 mm side walls, with direct cut-out for MG996R metal-gear servo and 4× M3 mounting holes (`49.5 × 10 mm` pitch). Two U-shaped retention clips (`20 × 20.5 mm`, `10 × 13.5 mm` slot) cut from the servo slot offcut are positioned under the servo body to slide onto the top edge of the smartphone.
 
 ![MG996R](9ME4004_D.webp)
 <br>
@@ -216,16 +218,16 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 -   **Acoustic & Environmental Ports:**
   -   **Bottom ePTFE membrane (`Ø10 mm`):** Offset pressure-equalization and vapor-permeable vent on the bottom bulkhead.
   -   **Upper ePTFE acoustic port (`Ø10 mm`):** Centered on the left side wall (`175 mm` from bottom / `85 mm` from top) directly at the height of the Galaxy XCover 5 top microphone for omnidirectional East/West acoustic detection while shielding against frontal wind noise.
-  -   **Bottom USB-C Pedestal, LoRa Bay & PG-13.5 Cable Gland (`Ø22 mm`):** The `Ø22 mm` disc offcut from the F608 bearing hole is bonded centrally (`214, 54`) on the bottom bulkhead as a rigid pedestal for the side-angled USB-C adapter, while the `PG-13.5` IP68 cable gland port is offset toward the front edge (`cy = 79.5`) for strain-relieved umbilical routing. The `XIAO ESP32S3 & Wio-SX1262` kit sits on a foam vibration isolator in the lower-left bay with its antenna adhered to the inner left wall, clear of the optical path.
--   **Center-of-Gravity (CoG) Ballast Attachment:** Dual bottom-corner anchor points for M4/M5 eye bolts and carabiner rigging, carrying an external counterweight tactical battery pouch.
+  -   **Bottom USB-C Pedestal, LoRa Bay & PG-13.5 Cable Gland (`Ø22 mm`):** The `Ø22 mm` disc offcut from the F608 bearing hole is mounted centrally (`214, 54`) on the bottom bulkhead as a rigid pedestal for the side-angled USB-C adapter, while the `PG-13.5` IP68 cable gland port is offset toward the front edge (`cy = 79.5`) for strain-relieved umbilical routing. The `XIAO ESP32S3 & Wio-SX1262` kit sits on a foam vibration isolator in the lower-left bay with its antenna routed along the inner left wall, clear of the optical path.
+-   **Center-of-Gravity (CoG) Ballast & Lower Rigging:** Dual bottom-corner anchor points for M4/M5 eye bolts and carabiner rigging remain retained to carry an external counterweight tactical pouch with a powerbank.
 
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
 
--   **Główne Zawieszenie (Górna Płyta):** Środkowe wycięcie (`Ø22 mm`) zaprojektowane dla zintegrowanego łożyska kołnierzowego F608 opierającego pręt gwintowany M8 / dynamiczną oś obrotu. *(Uwaga prototypowa: na etapie montażu wstępnego — w oczekiwaniu na dostawę docelowego łożyska F608 — dławiki kablowe zostały użyte wyłącznie jako tymczasowe prowadnice centrujące i stabilizujące pręt M8.)*
--   **Bezluzowe Sprzęgło Serwo → Oś M8 (Orczyk 6-ramienny + Nakrętka M8):** Na serwie MG996R zastosowano standardowy **orczyk sześcioramienny** współpracujący bezpośrednio z **nakrętką sześciokątną M8** (6 płaskich ścianek) skontrowaną na pręcie M8. W wewnętrzne otwory wszystkich 6 ramion orczyka wciśnięto na ciasno stalowe gwoździki pozyskane z uchwytów do przewodów światłowodowych — każdy z 6 gwoździków opiera się płasko o jedną z 6 ścianek nakrętki M8, tworząc sztywne, bezluzowe sprzęgło kształtowe bez konieczności dorabiania toczonych redukcji.
--   **Wewnętrzna Przegroda Napędowa i Chwytaki Smartfona:** Wycięcie pod serwo MG996R z metalową przekładnią wraz z 4 otworami montażowymi M3 (`49,5 × 10 mm`). Z odpadu wyciętego z gniazda serwa powstają dwa chwytaki w kształcie litery U (`20 × 20,5 mm`, szczelina `10 × 13,5 mm`), klejone pod spodem serwa i wsuwane od góry na krawędź smartfona.
+-   **Główne Zawieszenie i Warianty Osi (Górna Płyta):** Środkowe wycięcie (`Ø22 mm`) pod zintegrowane łożysko kołnierzowe F608 prowadzące **rurkę gwintowaną M8** (osiowe prowadzenie giętkich przewodów silikonowych odciążające mechanizm serwa i ułatwiające wymianę pakietów w węzłach 24h / stałych / PV) albo **opcjonalny pełny pręt gwintowany M8** (pozostawiony pod dolne zasilanie z powerbanku przy krótszych operacjach w terenie). *(Uwaga prototypowa: na etapie montażu wstępnego — w oczekiwaniu na dostawę docelowego łożyska F608 — dławiki kablowe pełniły wyłącznie rolę tymczasowych prowadnic osi.)*
+-   **Bezluzowe Sprzęgło Serwo → Oś M8 (Orczyk 6-ramienny + Nakrętka M8):** Na serwie MG996R zastosowano standardowy **orczyk sześcioramienny** współpracujący bezpośrednio z **nakrętką sześciokątną M8** (6 płaskich ścianek) skontrowaną na osi/rurce M8. W wewnętrzne otwory wszystkich 6 ramion orczyka wciśnięto na ciasno stalowe gwoździki pozyskane z uchwytów do przewodów światłowodowych — każdy z 6 gwoździków opiera się płasko o jedną z 6 ścianek nakrętki M8, tworząc sztywne, bezluzowe sprzęgło kształtowe bez konieczności dorabiania toczonych redukcji.
+-   **Wewnętrzna Przegroda Napędowa i Chwytaki Smartfona:** Skrócona półka nośna dopasowana pod ścianki 4 mm, z wycięciem pod serwo MG996R z metalową przekładnią oraz 4 otworami montażowymi M3 (`49,5 × 10 mm`). Z odpadu wyciętego z gniazda serwa powstają dwa chwytaki w kształcie litery U (`20 × 20,5 mm`, szczelina `10 × 13,5 mm`), osadzane pod spodem serwa i wsuwane od góry na krawędź smartfona.
 
 ![MG996R](9ME4004_D.webp)
 <br>
@@ -235,8 +237,8 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 -   **Porty Akustyczne i Środowiskowe:**
   -   **Dolna membrana ePTFE (`Ø10 mm`):** Asymetryczny zawór wyrównujący ciśnienie i przepuszczający parę wodną w dolnym deklu.
   -   **Górny port akustyczny ePTFE (`Ø10 mm`):** Umieszczony centralnie w osi lewej ścianki bocznej (`175 mm` od dołu / `85 mm` od góry) dokładnie na wysokości górnego mikrofonu Galaxy XCover 5 — zapewnia równomierny nasłuch w sektorze wschodnim i zachodnim przy jednoczesnej ochronie przed szumem czołowego wiatru.
-  -   **Dolna baza USB-C, wnęka LoRa i dławnica PG-13,5 (`Ø22 mm`):** Wycięty krążek `Ø22 mm` z otworu pod łożysko F608 jest wklejony centralnie (`214, 54`) w dolny dekiel jako podstawa pod kątowy adapter USB-C, natomiast otwór dławnicy kablowej `PG-13,5` (IP68) został przesunięty w stronę przedniej ścianki (`cy = 79.5`). Zestaw `XIAO ESP32S3 & Wio-SX1262` osadzono na piance wibroizolacyjnej w lewym dolnym narożniku z anteną przyklejoną do wewnętrznej powierzchni lewej ścianki, poza polem widzenia kamer.
--   **Balast Środka Ciężkości (CoG):** Dwa dolne punkty kotwiczące pod śruby z uchem M4/M5 i karabińczyki, przenoszące zewnętrzną taktyczną kieszeń na powerbank stanowiącą przeciwwagę.
+  -   **Dolna baza USB-C, wnęka LoRa i dławnica PG-13,5 (`Ø22 mm`):** Wycięty krążek `Ø22 mm` z otworu pod łożysko F608 jest osadzony centralnie (`214, 54`) w dolnym deklu jako podstawa pod kątowy adapter USB-C, natomiast otwór dławnicy kablowej `PG-13,5` (IP68) został przesunięty w stronę przedniej ścianki (`cy = 79.5`). Zestaw `XIAO ESP32S3 & Wio-SX1262` osadzono na piance wibroizolacyjnej w lewym dolnym narożniku z anteną prowadzoną wzdłuż lewej ścianki, poza polem widzenia kamer.
+-   **Balast Środka Ciężkości (CoG) i Dolne Zwiesia:** Dolne zwiesia / punkty kotwiczące pod woreczek taktyczny z powerbankiem pozostają zachowane.
 
 </details>
 
@@ -247,16 +249,38 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 </div>
 
 1.  **Edge Preparation:** Remove protective masking along joint interfaces. Degrease all bonding faces with isopropanol (`Dragon IPA Cleaner Spray`) and pre-align perpendicular walls using 24 mm painter's masking tape.
-2.  **Mandatory Offcut Bonding Blocks (6 Top + 6 Bottom):** All 12× laser-cut PMMA squares (`15 × 15 mm` from the heatsink window) are mandatory structural elements. Bond them in sets of **6 on the top lid** and **6 on the bottom lid** (3 evenly spaced along each long edge) using 2-component 5-minute epoxy adhesive (`Dragon Distal`, 25 ml syringe recommended). These blocks dramatically increase the epoxy joint surface area and create rigid mechanical seats against which the corner standoffs brace.
-3.  **Internal M3 Brass Standoff Frame (80 mm Span):** Assemble the 4 corner tie-rods using standard **M3 brass hex standoffs (`Aoqdqdqd 120 pcs` kit)** stacked in series to match the exact **80 mm** internal width of the side walls (e.g., `2× M3×20+6 mm` + `2× M3×15+6 mm` + `1× M3×10 mm` = `80 mm` per corner, or `3× M3×20+6 mm` + `1× M3×20 mm`), secured at both ends with **8× M3×6 mm screws**. Resting directly against the bonded `15 × 15 mm` lid blocks, this rigid internal skeleton squares the entire enclosure during adhesive curing and allows tool-assisted removal of both the front service hatch and the rear optical wall without gluing corner blocks or heat-set inserts. *(The 8× `15 × 8 mm` offcut blocks cut below the servo shelf remain available as optional internal spacers.)*
+2.  **Mandatory Offcut Bonding Blocks (6 Top + 6 Bottom):** All 12× laser-cut PMMA squares (`15 × 15 mm` from the heatsink window) are mandatory structural elements. Bond them in sets of **6 on the top lid** and **6 on the bottom lid** (3 evenly spaced along each long edge) using 2-component 5-minute epoxy adhesive (`Dragon Distal`). These blocks increase the epoxy joint surface area and create rigid mechanical seats against which the corner standoffs brace.
+3.  **Internal M3 Brass Standoff Frame (80 mm Span):** Assemble the 4 corner tie-rods using standard **M3 brass hex standoffs (`Aoqdqdqd 120 pcs` kit)** stacked in series to match the **80 mm** internal width of the side walls (e.g., `2× M3×20+6 mm` + `2× M3×15+6 mm` + `1× M3×10 mm` = `80 mm` per corner, or `3× M3×20+6 mm` + `1× M3×20 mm`), secured at both ends with **8× M3×6 mm screws**. Resting directly against the `15 × 15 mm` lid blocks, this internal frame squares the enclosure during curing and allows tool-assisted removal of the front service hatch and rear optical wall. *(The 8× `15 × 8 mm` offcut blocks below the servo shelf remain available as optional internal spacers.)*
+4.  **Adjustable Shelf on Vertical Standoffs & Foam Shims:** Do not permanently glue the servo shelf or serviceable assemblies; keep adhesive restricted to standoff supports and anchor blocks. Vertical standoffs allow shelf height adjustment across `EUD` form factors (`80 mm` interior, `10 mm` gripper slot) with foam shims (no cases): `XCover 5` fits directly; taller, thinner `Redmi Note 12` uses raised shelf height with foam shims; in the Galaxy S series, base models (`S23`–`S25`) match `XCover 5` height, `Plus` (`S23+`–`S25+`) use raised shelf height, and `Ultra` sits at the `80 mm` width limit with shelf height adjustment and foam shims as needed. `6 ml` of `Dragon Distal` (after IPA degreasing) proved sufficient for the enclosure build.
 
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
 
 1.  **Przygotowanie Krawędzi:** Usuń folię ochronną wzdłuż powierzchni łączeń. Odtłuść wszystkie powierzchnie klejenia izopropanolem (`Dragon IPA Cleaner Spray`) i spozycjonuj prostopadłe ścianki za pomocą taśmy malarskiej 24 mm.
-2.  **Obowiązkowe Klocki Wiążące z Odpadów (6 Góra + 6 Dół):** Wszystkie 12× wyciętych kwadratów PMMA (`15 × 15 mm` z okna radiatora) stanowi obowiązkowy element konstrukcyjny. Należy je wkleić po **6 sztuk na górnym deklu** i **6 sztuk na dolnym deklu** (po 3 równomiernie rozłożone wzdłuż dłuższych krawędzi) za pomocą dwuskładnikowego kleju epoksydowego 5 min (`Dragon Distal`, zalecana strzykawka 25 ml). Klocki te wielokrotnie zwiększają powierzchnię spoiny klejowej oraz tworzą sztywne punkty oporu dla narożnych dystansów.
-3.  **Wewnętrzny Szkielet z Mosiężnych Dystansów M3 (rozstaw 80 mm):** Skręć 4 narożne przeloty z **mosiężnych tulei dystansowych M3 (zestaw `Aoqdqdqd 120 szt.`)**, łącząc je szeregowo na dokładną szerokość wewnętrzną ścianek bocznych **80 mm** (np. `2× M3×20+6 mm` + `2× M3×15+6 mm` + `1× M3×10 mm` = `80 mm` na narożnik lub `3× M3×20+6 mm` + `1× M3×20 mm`) i domykając z obu stron **8× śrubami M3×6 mm**. Dystanse zapierają się bezpośrednio o wklejone w dekle kwadraty `15 × 15 mm`, tworząc sztywny szkielet pozycjonujący obudowę na czas wiązania kleju i umożliwiający pełny demontaż przedniej klapy rewizyjnej oraz tylnej ścianki optycznej bez konieczności wtapiania gwintów. *(Dodatkowe 8× klocków `15 × 8 mm` wyciętych spod półki serwa służy jako opcjonalne dystanse wewnętrzne.)*
+2.  **Obowiązkowe Klocki Wiążące z Odpadów (6 Góra + 6 Dół):** Wszystkie 12× wyciętych kwadratów PMMA (`15 × 15 mm` z okna radiatora) stanowi obowiązkowy element konstrukcyjny. Należy je wkleić po **6 sztuk na górnym deklu** i **6 sztuk na dolnym deklu** (po 3 równomiernie rozłożone wzdłuż dłuższych krawędzi) za pomocą dwuskładnikowego kleju epoksydowego 5 min (`Dragon Distal`). Klocki te zwiększają powierzchnię spoiny klejowej oraz tworzą sztywne punkty oporu dla narożnych dystansów.
+3.  **Wewnętrzny Szkielet z Mosiężnych Dystansów M3 (rozstaw 80 mm):** Skręć 4 narożne przeloty z **mosiężnych tulei dystansowych M3 (zestaw `Aoqdqdqd 120 szt.`)**, łącząc je szeregowo na **80 mm** (np. `2× M3×20+6 mm` + `2× M3×15+6 mm` + `1× M3×10 mm` = `80 mm` na narożnik lub `3× M3×20+6 mm` + `1× M3×20 mm`) i domykając z obu stron **8× śrubami M3×6 mm**. Dystanse zapierają się o klocki `15 × 15 mm`, tworząc szkielet na czas wiązania kleju i umożliwiając demontaż przedniej klapy rewizyjnej oraz tylnej ścianki optycznej. *(Dodatkowe 8× klocków `15 × 8 mm` spod półki serwa służy jako opcjonalne dystanse wewnętrzne.)*
+4.  **Regulacja półki na pionowych dystansach i pianki:** Nie kleimy na stałe samej półki serwa ani elementów serwisowych — żywicę ograniczamy do wsparć dystansów i gniazd oporowych. Pionowe dystanse pozwalają regulować wysokość półki pod różne urządzenia `EUD` (wnętrze `80 mm`, chwytaki `10 mm`) z użyciem pianek (bez etui): `XCover 5` wchodzi bez zmian; wyższy i cieńszy `Redmi Note 12` wymaga podniesienia półki oraz pianek; w serii Galaxy S bazowe (`S23`–`S25`) pokrywają się wysokością z `XCover 5`, `Plus` (`S23+`–`S25+`) wymagają podniesienia półki, a `Ultra` jest na granicy szerokości `80 mm` z korektą wysokości półki i piankami w razie potrzeby. W praktyce `6 ml` kleju `Dragon Distal` (po odtłuszczeniu IPA) wystarczyło do sklejenia obudowy.
+
+</details>
+
+---
+
+<div dir="auto">
+<h2 dir="auto">🇺🇸 / 🇵🇱 4b. 24h Power Budget, Top Mount & Control Software / Bilans Zasilania 24h, Montaż Górny i Oprogramowanie Obsługi</h2>
+</div>
+
+-   **Measured Load & 24h Budget:** `Galaxy XCover 5` (`3000 mAh`) dropped from `100%` to `26%` over `12 h` (`2220 mAh`, `~185 mA` average), scaling to `4440 mAh` (`~16.4 Wh` @ `3.7 V`) over `24 h` for that profile before continuous LoRa node draw (`XIAO ESP32S3 & Wio-SX1262 Kit`, `Meshtastic` / `MeshCore`) and cold-weather margin.
+-   **Top-Plate Holder, `1S6P` Pack & Power Modes:** Mounts the `21700` holder assembly near the top ceiling plate (`strop`) for quick field pack swaps in rotation, sizing `1S6P` packs for 24 h operation with cold-weather margin (`6× Akyga AKY2185` `INR21700-60M 2C`, `3.6 V`, `6000 mAh`, `21.6 Wh`, flat-top without PCM = `36,000 mAh` / `36 Ah` / `129.6 Wh` nominal; compact `21700` SMT/SMD holders per `LoRa MeshCore`). Dedicated option for **continuous/fixed power (generator/mains) or PV charging** (with an optional buffer / 6-bay `XTAR UC6` charger, `5 V / 3 A` USB-C, LCD, `TC-CC-CV`, `0.5 A`/bay for 4–6 cells), while the **optional solid M8 rod + lower rigging for a tactical pouch with a powerbank** remains available for shorter field operations.
+-   **Control & Telemetry Software (`BLOX-TAK-RTOS-ALERT` over ADB / WireGuard):** Combines a power and `O-F_ed88` BLE link guard (`dumpsys battery` + `logcat` -> triggers `eas_alert.wav` on low battery or BLE link drop) with multi-target audio capture over `10.0.0.x:5555` via `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`) with thread and `scrcpy` process management.
+
+<details>
+<summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
+<br>
+
+-   **Pomiary i bilans 24h:** `Galaxy XCover 5` (`3000 mAh`) zanotował spadek ze `100%` do `26%` w `12 h` (`2220 mAh`, `~185 mA` średnio), co daje `4440 mAh` (`~16,4 Wh` @ `3,7 V`) na `24 h` samego tego profilu, przed doliczeniem ciągłej pracy węzła LoRa (`XIAO ESP32S3 & Wio-SX1262 Kit`, `Meshtastic` / `MeshCore`) i marginesu na niskie temperatury.
+-   **Koszyk przy stropie, pakiet `1S6P` i warianty zasilania:** Montaż koszyka `21700` przy płytce stropowej pozwala na szybką rotacyjną wymianę pakietów w terenie; pakiet `1S6P` jest liczony na 24 h pracy z zapasem na warunki zimowe (`6× Akyga AKY2185` `INR21700-60M 2C`, `3,6 V`, `6000 mAh`, `21,6 Wh`, flat-top bez PCM = `36 000 mAh` / `36 Ah` / `129,6 Wh` nominalnie; koszyki `21700` SMT/SMD wg `LoRa MeshCore`). To opcja dedykowana pod **zasilanie stałe (agregat / sieć) lub ładowanie PV** (z opcjonalnym buforem / ładowarką 6-kanałową `XTAR UC6`, `5 V / 3 A` USB-C, LCD, `TC-CC-CV`, `0,5 A`/kanał przy 4–6 ogniwach), podczas gdy **opcjonalny pełny pręt M8 oraz dolne zwiesia pod woreczek taktyczny z powerbankiem** zostają zachowane do krótszych operacji w terenie.
+-   **Oprogramowanie obsługi (`BLOX-TAK-RTOS-ALERT` po ADB / WireGuard):** Łączy strażnika zasilania i linku BLE `O-F_ed88` (`dumpsys battery` + `logcat` -> wyzwalanie `eas_alert.wav` przy niskim stanie baterii lub zaniku linku) z wielopunktowym zrzutem/nasłuchem audio po `10.0.0.x:5555` przez `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`) oraz zarządzaniem wątkami i procesami `scrcpy`.
 
 </details>
 
@@ -274,12 +298,22 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
     <rect x="10" y="10" width="128" height="88" />
     <circle cx="74" cy="54" r="11" stroke="#dc143c" /> <!-- Otwór na łożysko F608 -->
 
+    <circle cx="34" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
+    <circle cx="114" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
+    <circle cx="34" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
+    <circle cx="114" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
+
     <!-- 2. DEKIEL DOLNY (128x88 mm) -->
     <rect x="150" y="10" width="128" height="88" />
     <circle cx="174" cy="54" r="2" stroke="#dc143c" /> <!-- Lewy otwór na hak M4 -->
     <circle cx="254" cy="54" r="2" stroke="#dc143c" /> <!-- Prawy otwór na hak M4 -->
     <circle cx="214" cy="34" r="5" stroke="#dc143c" /> <!-- Dolna membrana ePTFE -->
     <circle cx="214" cy="79.5" r="11" stroke="#dc143c" /> <!-- Przepust kablowy / Dławnica PG-13,5 -->
+
+    <circle cx="174" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
+    <circle cx="254" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
+    <circle cx="174" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
+    <circle cx="254" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
 
     <!-- 3. WEWNĘTRZNA PÓŁKA NOŚNA NA SERWO (120x80 mm) -->
     <rect x="290" y="10" width="120" height="80" />
@@ -293,6 +327,11 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
     <line x1="340" y1="40" x2="340" y2="60" stroke="#dc143c" /> <!-- Podział odpadu na 2 chwytaki (20x20.5 mm) -->
     <path d="M 319.5 45 L 333 45 L 333 55 L 319.5 55" stroke="#dc143c" /> <!-- Chwytak lewy (obrócony 90°): szczelina 10x13.5 mm -->
     <path d="M 360.5 45 L 347 45 L 347 55 L 360.5 55" stroke="#dc143c" /> <!-- Chwytak prawy (obrócony 90°): szczelina 10x13.5 mm -->
+
+    <circle cx="310" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
+    <circle cx="390" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
+    <circle cx="310" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
+    <circle cx="390" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
 
     <!-- Pasek 120x8 mm pod półką (8 klocków 15x8 mm, wspólne linie cięcia, odsunięty po 6 mm od półki i pleców) -->
     <line x1="305" y1="96" x2="305" y2="104" stroke="#dc143c" />
