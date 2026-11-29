@@ -221,7 +221,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
   -   **Dolna membrana ePTFE (`Ø10 mm`):** Asymetryczny zawór wyrównujący ciśnienie i przepuszczający parę wodną w dolnym deklu (`cx = 214, cy = 34` w SVG).
   -   **Górny port akustyczny ePTFE (`Ø10 mm`):** Umieszczony centralnie w osi szerokości 80 mm lewej ścianki bocznej (`175 mm` od dołu / `85 mm` od góry, `cx = 185, cy = 290` w SVG, na wysokości górnego mikrofonu Galaxy XCover 5 w docelowej orientacji węzła) — zapewnia równomierny nasłuch w sektorze wschodnim i zachodnim przy jednoczesnej ochronie przed szumem czołowego wiatru.
   -   **Dolna baza USB-C, wnęka LoRa i dławnica PG-13,5 (`Ø22 mm`):** Wycięty krążek `Ø22 mm` z otworu pod łożysko F608 jest osadzony centralnie (`214, 54`) w dolnym deklu jako podstawa pod kątowy adapter USB-C, natomiast otwór dławnicy kablowej `PG-13,5` (IP68) znajduje się pod współrzędnymi `cx = 214, cy = 79.5` (`r = 11 mm` w SVG). Zestaw `XIAO ESP32S3 & Wio-SX1262` osadzono na piance wibroizolacyjnej w lewym dolnym narożniku z anteną prowadzoną wzdłuż lewej ścianki, poza polem widzenia kamer.
--   **Balast Środka Ciężkości (CoG) i Dolne Zwiesia:** Dolne zwiesia / punkty kotwiczące pod woreczek taktyczny z powerbankiem pozostają zachowane.
+-   **Balast Środka Ciężkości (CoG) i Dolne zawiesia:** Dolne zawiesia / punkty kotwiczące pod woreczek taktyczny z powerbankiem pozostają zachowane.
 
 </details>
 
@@ -256,7 +256,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
 
--   **Pomiary endurance (`16 000 mAh` z powerbanków -> `12h`) i architektura równoległa `1S6P` (21700):** Po ostatnich pomiarach na zasilaniu z powerbanków o łącznej pojemności `16 000 mAh` (`4000 mAh` na tor węzła/LoRa oraz powerbank `12 000 mAh` wspierający `Galaxy XCover 5`) osiągnęliśmy `12h` — stąd kierunek prototypowania pod układ `1S6P` (6 ogniw 21700 spiętych równolegle na jednym stopniu napięciowym: napięcie pojedynczego ogniwa Li-ion ~3,6–3,7 V i sumowana pojemność wszystkich 6 ogniw, przy połączeniu równoległym `+` do `+` oraz `-` do `-`, m.in. ogniwa `Akyga AKY2185` / `INR21700-60M` 6000 mAh w modułowych koszykach 21700) zasilający węzeł (szybka rotacja ogniw co 24h przy mocowaniu kapsuły obok płytki stropowej, praca stacjonarna w jednym miejscu powyżej `24h` na bazie rotacji ogniw, zasilania stałego lub `PV` na rurce gwintowanej M8 z giętkim przewodem silikonowym pod obrót do `180°`, ładowarka `XTAR UC6` vs opcjonalny pełny pręt M8 z dolnymi zwiesiami pod woreczek taktyczny z powerbankiem na krótsze wyjścia).
+-   **Pomiary endurance (`16 000 mAh` z powerbanków -> `12h`) i architektura równoległa `1S6P` (21700):** Po ostatnich pomiarach na zasilaniu z powerbanków o łącznej pojemności `16 000 mAh` (`4000 mAh` na tor węzła/LoRa oraz powerbank `12 000 mAh` wspierający `Galaxy XCover 5`) osiągnęliśmy `12h` — stąd kierunek prototypowania pod układ `1S6P` (6 ogniw 21700 spiętych równolegle na jednym stopniu napięciowym: napięcie pojedynczego ogniwa Li-ion ~3,6–3,7 V i sumowana pojemność wszystkich 6 ogniw, przy połączeniu równoległym `+` do `+` oraz `-` do `-`, m.in. ogniwa `Akyga AKY2185` / `INR21700-60M` 6000 mAh w modułowych koszykach 21700) zasilający węzeł (szybka rotacja ogniw co 24h przy mocowaniu kapsuły obok płytki stropowej, praca stacjonarna w jednym miejscu powyżej `24h` na bazie rotacji ogniw, zasilania stałego lub `PV` na rurce gwintowanej M8 z giętkim przewodem silikonowym pod obrót do `180°`, ładowarka `XTAR UC6` vs opcjonalny pełny pręt M8 z dolnymi zawiesiami pod woreczek taktyczny z powerbankiem na krótsze wyjścia).
 -   **Oprogramowanie obsługi (`BLOX-TAK-RTOS-ALERT` po ADB / WireGuard):** Łączy nadzór zasilania i linku BLE z `O-F_ed88` (`ed:89`) (`dumpsys battery` + `logcat`, odpytywanie `45 s`, cooldown `600 s`, okno `90 s` -> `eas_alert.wav`) z wielopunktowym zrzutem/nasłuchem audio po `10.0.0.x:5555` przez `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`).
 
 </details>
@@ -273,10 +273,10 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
     <rect x="10" y="10" width="128" height="88" />
     <circle cx="74" cy="54" r="11" stroke="#dc143c" /> <!-- Otwór na łożysko F608 -->
 
-    <circle cx="34" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
-    <circle cx="114" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
-    <circle cx="34" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
-    <circle cx="114" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
+    <circle cx="34" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LG -->
+    <circle cx="114" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PG -->
+    <circle cx="34" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LD -->
+    <circle cx="114" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PD -->
 
     <!-- 2. DEKIEL DOLNY (128x88 mm) -->
     <rect x="150" y="10" width="128" height="88" />
@@ -285,10 +285,10 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
     <circle cx="214" cy="34" r="5" stroke="#dc143c" /> <!-- Dolna membrana ePTFE -->
     <circle cx="214" cy="79.5" r="11" stroke="#dc143c" /> <!-- Przepust kablowy / Dławnica PG-13,5 -->
 
-    <circle cx="174" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
-    <circle cx="254" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
-    <circle cx="174" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
-    <circle cx="254" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
+    <circle cx="174" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LG -->
+    <circle cx="254" cy="32" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PG -->
+    <circle cx="174" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LD -->
+    <circle cx="254" cy="76" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PD -->
 
     <!-- 3. WEWNĘTRZNA PÓŁKA NOŚNA NA SERWO (120x80 mm) -->
     <rect x="290" y="10" width="120" height="80" />
@@ -303,10 +303,10 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
     <path d="M 319.5 45 L 333 45 L 333 55 L 319.5 55" stroke="#dc143c" /> <!-- Chwytak lewy (obrócony 90°): szczelina 10x13.5 mm -->
     <path d="M 360.5 45 L 347 45 L 347 55 L 360.5 55" stroke="#dc143c" /> <!-- Chwytak prawy (obrócony 90°): szczelina 10x13.5 mm -->
 
-    <circle cx="310" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LG -->
-    <circle cx="390" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PG -->
-    <circle cx="310" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia LD -->
-    <circle cx="390" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zwiesia PD -->
+    <circle cx="310" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LG -->
+    <circle cx="390" cy="28" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PG -->
+    <circle cx="310" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia LD -->
+    <circle cx="390" cy="72" r="1.75" stroke="#dc143c" /> <!-- Pionowy dystans zawiesia PD -->
 
     <!-- Pasek 120x8 mm pod półką (8 klocków 15x8 mm, wspólne linie cięcia, odsunięty po 6 mm od półki i pleców) -->
     <line x1="305" y1="96" x2="305" y2="104" stroke="#dc143c" />
