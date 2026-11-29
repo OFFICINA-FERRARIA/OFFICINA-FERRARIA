@@ -1,6 +1,4 @@
-<div dir="auto">
-<h1 dir="auto">🇺🇸 / 🇵🇱 C5ISR Tactical Node — Mechanical Enclosure (Rev 1.2)</h1>
-</div>
+# 🇺🇸 / 🇵🇱 C5ISR Tactical Node — Mechanical Enclosure (Rev 1.2)
 
 This directory contains production-ready 2D CAM laser cutting vector profiles and mechanical specifications for the ruggedized, outdoor C5ISR acoustic/optical observation node enclosure, and prospectively — after power consumption verification and measurements — WiGLE radio scanning as well.
 
@@ -9,11 +7,9 @@ This directory contains production-ready 2D CAM laser cutting vector profiles an
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 
-<div dir="auto">
-<h1 dir="auto">🇵🇱 Węzeł Taktyczny C5ISR — Obudowa Mechaniczna (Rev 1.2)</h1>
-</div>
+# 🇵🇱 Węzeł Taktyczny C5ISR — Obudowa Mechaniczna (Rev 1.2)
+
 Ten katalog zawiera gotowe do produkcji profile wektorowe CAM 2D do cięcia laserowego oraz specyfikacje mechaniczne dla wzmocnionej, zewnętrznej obudowy węzła obserwacji akustyczno-optycznej C5ISR, a docelowo — po zweryfikowaniu i pomiarach zużycia energii — również skanowanie radiowe WiGLE.
-<br><br>
 
 👉 **[REJESTRACJA](https://officina-ferraria.github.io/OFFICINA-FERRARIA/#Rejestracja)**
 
@@ -21,9 +17,7 @@ Ten katalog zawiera gotowe do produkcji profile wektorowe CAM 2D do cięcia lase
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 Hardware Components & Financial Transparency / Zamówione Podzespoły i Transparentność Finansowa</h2>
-</div>
+## 🇺🇸 / 🇵🇱 Hardware Components & Financial Transparency / Zamówione Podzespoły i Transparentność Finansowa
 
 The core hardware components for this node have been successfully ordered and paid for. For full transparency, the raw PDF confirmations are available directly in this repository:
 - 📄 [Kamami_2026-11-07.pdf](./Kamami_2026-11-07.pdf) - Order confirmation.
@@ -34,9 +28,7 @@ The mechanical enclosure components have been quoted and fabricated by PlasticEx
 - 📄 [FSPE202611266.pdf](./FSPE202611266.pdf) - VAT Invoice from Contra Sp. z o.o.
 - 📄 [statement_202631300096025.pdf](./statement_202631300096025.pdf) - Paysafecard payment statement.
 
-<div dir="auto">
-<h3 dir="auto">🛒 How to order</h3>
-</div>
+### 🛒 How to order
 
 To automatically add the quoted enclosure components to your cart, click the **ORDER** link below (you must be logged into the PlasticExpress platform first).
 
@@ -52,9 +44,8 @@ To automatically add the quoted enclosure components to your cart, click the **O
 >
 > **Why is this important?**
 > - The servo cutout was shifted by 10 mm to align the MG996R drive axis with the M8 axis/threaded tube in the F608 bearing, and 4× M3 servo mounting holes (`49.5 × 10 mm` pitch) were added.
-> - Added 4× M3 corner holes to the rear optical wall, enlarged and offset the bottom PG-13.5 gland cutout (`Ø22 mm`), and relocated the upper ePTFE acoustic membrane cutout to the left side wall (`175 mm` from bottom) to align with the top microphone of the Galaxy XCover 5.
+> - Added 4× M3 corner holes to the rear optical wall, enlarged and offset the bottom PG-13.5 gland cutout (`Ø22 mm`), and relocated the upper ePTFE acoustic membrane cutout to the left side wall (`175 mm` from bottom / `85 mm` from top, `cx = 185, cy = 290` in SVG, aligned with the top microphone height of the Galaxy XCover 5).
 > - **Keep offcuts:** Do not discard cutouts from the servo slot (2× U-shaped smartphone retention clips), heatsink window (12× `15 × 15 mm` mandatory structural bonding blocks), or the `120 × 8 mm` strip below the servo shelf (8× `15 × 8 mm` spacer blocks).
-<br>
 
 **Project Bill of Materials (BOM) & Costs** (Exchange rates via NBP, 2026-11-23: 1 USD = 4.06 PLN | 1 EUR = 4.46 PLN)
 
@@ -85,6 +76,8 @@ To automatically add the quoted enclosure components to your cart, click the **O
 | **-** | **SUBTOTAL (HARDWARE & CONSUMABLES)** | **-** | **42.28 zł** | **$10.41** | **€9.48** |
 | **-** | **GRAND TOTAL PAID** | **-** | **248.54 zł** | **$61.21** | **€55.73** |
 
+*(Note: The `1S6P` 21700 cell holders, `Akyga AKY2185` / `INR21700-60M` 6000 mAh cells, and `XTAR UC6` charger referenced in Section 4b represent the next-stage power upgrade path and are not included in the initial prototype BOM above.)*
+
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
@@ -98,9 +91,7 @@ Elementy mechaniczne obudowy zostały wycenione i wyprodukowane przez PlasticExp
 - 📄 [FSPE202611266.pdf](./FSPE202611266.pdf) - Faktura VAT (Contra Sp. z o.o.).
 - 📄 [statement_202631300096025.pdf](./statement_202631300096025.pdf) - Wyciąg płatności Paysafecard.
 
-<div dir="auto">
-<h3 dir="auto">🛒 Jak zamówić</h3>
-</div>
+### 🛒 Jak zamówić
 
 Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższy przycisk **ZAMÓW** (wymagane jest wcześniejsze zalogowanie na platformie PlasticExpress).
 
@@ -116,7 +107,7 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 >
 > **Dlaczego to ważne?**
 > - Otwór na serwo MG996R został przesunięty o 10 mm, aby oś napędu idealnie zgadzała się z osią M8 / rurką gwintowaną w łożysku F608, oraz dodano 4 otwory montażowe M3 (`49,5 × 10 mm`).
-> - Dodano 4 narożne otwory M3 w tylnej ściance optycznej, powiększono i przesunięto otwór dławnicy PG-13,5 (`Ø22 mm`) pod przednią ściankę oraz przeniesiono górną membranę akustyczną ePTFE na lewą ściankę boczną (`175 mm` od dołu) na wysokość górnego mikrofonu Galaxy XCover 5.
+> - Dodano 4 narożne otwory M3 w tylnej ściance optycznej, powiększono i przesunięto otwór dławnicy PG-13,5 (`Ø22 mm`) pod przednią ściankę oraz przeniesiono górną membranę akustyczną ePTFE na lewą ściankę boczną (`175 mm` od dołu / `85 mm` od góry, `cx = 185, cy = 290` w SVG, na wysokości górnego mikrofonu Galaxy XCover 5).
 > - **Zachowanie odpadów:** Prośba o niewyrzucanie wyciętych elementów z otworu serwa (2× chwytak U pod smartfon), okna radiatora (12× obowiązkowe kostki konstrukcyjne `15 × 15 mm`) oraz paska `120 × 8 mm` spod półki (8× klocek dystansowy `15 × 8 mm`).
 
 **Zestawienie kosztów podzespołów** (Średni kurs NBP z dn. 2026-11-23: 1 USD = 4,06 PLN | 1 EUR = 4,46 PLN)
@@ -148,20 +139,20 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 | **-** | **SUMA CZĘŚCIOWA (ELEMENTY ZŁĄCZNE I CHEMIA)** | **-** | **42,28 zł** | **$10.41** | **€9.48** |
 | **-** | **ZAPŁACONO W SUMIE** | **-** | **248,54 zł** | **$61.21** | **€55.73** |
 
+*(Uwaga: Koszyki na ogniwa 21700 pod układ `1S6P`, ogniwa `Akyga AKY2185` / `INR21700-60M` 6000 mAh oraz ładowarka `XTAR UC6` opisane w sekcji 4b stanowią kolejny etap rozbudowy toru zasilania i nie są ujęte w powyższym zestawieniu prototypu wstępnego.)*
+
 </details>
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 1. Manufacturing Profile Overview / Przegląd Profilu Produkcyjnego</h2>
-</div>
+## 🇺🇸 / 🇵🇱 1. Manufacturing Profile Overview / Przegląd Profilu Produkcyjnego
 
 ![Enclosure Vector Layout](C5ISR_Node_Enclosure_FlatPattern_PMMA-4mm_Rev1.2.svg)
 
 -   **Source File:** `C5ISR_Node_Enclosure_FlatPattern_PMMA-4mm_Rev1.2.svg`
 -   **Scale:** 1:1 (True Metric, Millimeters)
 -   **Cutting Process:** Industrial CO2 / Fiber Laser CNC
--   **Target Hardware Compatibility:** Samsung Galaxy XCover 5 (Strict tolerance for dual-camera optical shroud alignment, top microphone acoustic port, and 10 mm slide-in retention clips)
+-   **Target Hardware Compatibility:** Samsung Galaxy XCover 5 (Strict tolerance for dual-camera optical shroud alignment, top microphone acoustic port, and 10 mm slide-in retention clips; adaptable via vertical standoffs and foam shims to `Redmi Note 12` and `Galaxy S` series)
 
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
@@ -170,15 +161,13 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 -   **Plik Źródłowy:** `C5ISR_Node_Enclosure_FlatPattern_PMMA-4mm_Rev1.2.svg`
 -   **Skala:** 1:1 (Rzeczywiste wymiary metryczne, milimetry)
 -   **Proces Cięcia:** Przemysłowy laser CNC CO2 / Fiber
--   **Kompatybilność Sprzętowa:** Samsung Galaxy XCover 5 (Ścisła tolerancja dla osłony optycznej podwójnego aparatu, portu akustycznego górnego mikrofonu oraz wsuwanych uchwytów 10 mm)
+-   **Kompatybilność Sprzętowa:** Samsung Galaxy XCover 5 (Ścisła tolerancja dla osłony optycznej podwójnego aparatu, portu akustycznego górnego mikrofonu oraz wsuwanych uchwytów 10 mm; możliwość adaptacji dzięki pionowym dystansom i piankom pod `Redmi Note 12` oraz serię `Galaxy S`)
 
 </details>
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 2. Material Specifications & Fabrication Notes / Specyfikacja Materiałowa</h2>
-</div>
+## 🇺🇸 / 🇵🇱 2. Material Specifications & Fabrication Notes / Specyfikacja Materiałowa
 
 | Parameter | Specification | Notes |
 | :--- | :--- | :--- |
@@ -202,23 +191,19 @@ Aby automatycznie dodać wycenione elementy obudowy do koszyka, kliknij poniższ
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 3. Mechanical Interface & Features / Interfejs Mechaniczny</h2>
-</div>
+## 🇺🇸 / 🇵🇱 3. Mechanical Interface & Features / Interfejs Mechaniczny
 
 -   **Primary Suspension & Axis Options (Top Plate):** Center cut-out (`Ø22 mm`) for an integrated F608 flanged bearing carrying either an **M8 threaded tube** (routes flexible silicone wires along the axis to relieve servo stress and simplify pack swaps for 24h rotational/fixed/PV nodes) or an **optional solid M8 threaded rod** (retained for bottom powerbank-fed setups on shorter field deployments). *(Note: During initial bench prototyping prior to F608 bearing delivery, IP68 cable glands served strictly as temporary axial alignment guides.)*
 -   **Zero-Backlash Servo-to-Axis Shaft Coupling (6-Arm Horn + Hex Nut):** The MG996R servo uses its standard **6-arm horn** paired directly with a standard **M8 hex nut** (6 flat faces) locked on the M8 axis/tube. Six steel nails salvaged from fiber-optic cable clips are press-fitted tightly into the inner holes of all 6 horn arms — each nail braces flush against one of the 6 flat faces of the M8 nut, forming a rigid, zero-backlash mechanical torque coupler without requiring a custom machined adapter.
--   **Internal Drive Partition & Smartphone Retention:** Shortened partition shelf accommodating 4 mm side walls, with direct cut-out for MG996R metal-gear servo and 4× M3 mounting holes (`49.5 × 10 mm` pitch). Two U-shaped retention clips (`20 × 20.5 mm`, `10 × 13.5 mm` slot) cut from the servo slot offcut are positioned under the servo body to slide onto the top edge of the smartphone.
+-   **Internal Drive Partition, Vertical Standoffs & Smartphone Retention:** Shortened partition shelf accommodating 4 mm side walls with redesigned vertical standoff positions on the lids and shelf for shelf-height adjustment across EUD form factors (`Galaxy XCover 5`, `Redmi Note 12`, and `Galaxy S` series with foam shims). Includes direct cut-out for MG996R metal-gear servo (nominal 180° positional travel at ~500–2500 µs PWM) and 4× M3 mounting holes (`49.5 × 10 mm` pitch). Two U-shaped retention clips (`20 × 20.5 mm`, `10 × 13.5 mm` slot) cut from the servo slot offcut are positioned under the servo body to slide onto the top edge of the smartphone.
 
 ![MG996R](9ME4004_D.webp)
-<br>
-Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 
 -   **Thermal Management:** Right side wall cut-out (`100 × 40 mm`) sized for a passively cooled, finned extruded aluminum heatsink interface.
 -   **Acoustic & Environmental Ports:**
-  -   **Bottom ePTFE membrane (`Ø10 mm`):** Offset pressure-equalization and vapor-permeable vent on the bottom bulkhead.
-  -   **Upper ePTFE acoustic port (`Ø10 mm`):** Centered on the left side wall (`175 mm` from bottom / `85 mm` from top) directly at the height of the Galaxy XCover 5 top microphone for omnidirectional East/West acoustic detection while shielding against frontal wind noise.
-  -   **Bottom USB-C Pedestal, LoRa Bay & PG-13.5 Cable Gland (`Ø22 mm`):** The `Ø22 mm` disc offcut from the F608 bearing hole is mounted centrally (`214, 54`) on the bottom bulkhead as a rigid pedestal for the side-angled USB-C adapter, while the `PG-13.5` IP68 cable gland port is offset toward the front edge (`cy = 79.5`) for strain-relieved umbilical routing. The `XIAO ESP32S3 & Wio-SX1262` kit sits on a foam vibration isolator in the lower-left bay with its antenna routed along the inner left wall, clear of the optical path.
+  -   **Bottom ePTFE membrane (`Ø10 mm`):** Offset pressure-equalization and vapor-permeable vent on the bottom bulkhead (`cx = 214, cy = 34` in SVG).
+  -   **Upper ePTFE acoustic port (`Ø10 mm`):** Centered along the 80 mm width of the left side wall (`175 mm` from bottom / `85 mm` from top, `cx = 185, cy = 290` in SVG, aligned with the Galaxy XCover 5 top microphone height in the assembled/mounted node orientation) for omnidirectional East/West acoustic detection while shielding against frontal wind noise.
+  -   **Bottom USB-C Pedestal, LoRa Bay & PG-13.5 Cable Gland (`Ø22 mm`):** The `Ø22 mm` disc offcut from the F608 bearing hole is mounted centrally (`214, 54`) on the bottom bulkhead as a rigid pedestal for the side-angled USB-C adapter, while the `PG-13.5` IP68 cable gland port is offset toward the front edge (`cx = 214, cy = 79.5`, `r = 11 mm` in SVG) for strain-relieved umbilical routing. The `XIAO ESP32S3 & Wio-SX1262` kit sits on a foam vibration isolator in the lower-left bay with its antenna routed along the inner left wall, clear of the optical path.
 -   **Center-of-Gravity (CoG) Ballast & Lower Rigging:** Dual bottom-corner anchor points for M4/M5 eye bolts and carabiner rigging remain retained to carry an external counterweight tactical pouch with a powerbank.
 
 <details>
@@ -227,26 +212,22 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 
 -   **Główne Zawieszenie i Warianty Osi (Górna Płyta):** Środkowe wycięcie (`Ø22 mm`) pod zintegrowane łożysko kołnierzowe F608 prowadzące **rurkę gwintowaną M8** (osiowe prowadzenie giętkich przewodów silikonowych odciążające mechanizm serwa i ułatwiające wymianę pakietów w węzłach 24h / stałych / PV) albo **opcjonalny pełny pręt gwintowany M8** (pozostawiony pod dolne zasilanie z powerbanku przy krótszych operacjach w terenie). *(Uwaga prototypowa: na etapie montażu wstępnego — w oczekiwaniu na dostawę docelowego łożyska F608 — dławiki kablowe pełniły wyłącznie rolę tymczasowych prowadnic osi.)*
 -   **Bezluzowe Sprzęgło Serwo → Oś M8 (Orczyk 6-ramienny + Nakrętka M8):** Na serwie MG996R zastosowano standardowy **orczyk sześcioramienny** współpracujący bezpośrednio z **nakrętką sześciokątną M8** (6 płaskich ścianek) skontrowaną na osi/rurce M8. W wewnętrzne otwory wszystkich 6 ramion orczyka wciśnięto na ciasno stalowe gwoździki pozyskane z uchwytów do przewodów światłowodowych — każdy z 6 gwoździków opiera się płasko o jedną z 6 ścianek nakrętki M8, tworząc sztywne, bezluzowe sprzęgło kształtowe bez konieczności dorabiania toczonych redukcji.
--   **Wewnętrzna Przegroda Napędowa i Chwytaki Smartfona:** Skrócona półka nośna dopasowana pod ścianki 4 mm, z wycięciem pod serwo MG996R z metalową przekładnią oraz 4 otworami montażowymi M3 (`49,5 × 10 mm`). Z odpadu wyciętego z gniazda serwa powstają dwa chwytaki w kształcie litery U (`20 × 20,5 mm`, szczelina `10 × 13,5 mm`), osadzane pod spodem serwa i wsuwane od góry na krawędź smartfona.
+-   **Wewnętrzna Przegroda Napędowa, Dystanse Pionowe i Chwytaki Smartfona:** Skrócona półka nośna dopasowana pod ścianki 4 mm z przeprojektowanymi punktami pod dystanse pionowe na deklach i półce do regulacji wysokości półki pod różne smartfony/EUD (`Galaxy XCover 5`, `Redmi Note 12` oraz seria `Galaxy S` z piankami). Wycięcie pod serwo MG996R z metalową przekładnią (zakres pozycyjny nominalnie 180° przy impulsie PWM ~500–2500 µs) oraz 4 otwory montażowe M3 (`49,5 × 10 mm`). Z odpadu wyciętego z gniazda serwa powstają dwa chwytaki w kształcie litery U (`20 × 20,5 mm`, szczelina `10 × 13,5 mm`), osadzane pod spodem serwa i wsuwane od góry na krawędź smartfona.
 
 ![MG996R](9ME4004_D.webp)
-<br>
-Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 
 -   **Zarządzanie Termiczne:** Wycięcie w prawej bocznej ściance (`100 × 40 mm`) dostosowane pod pasywnie chłodzony radiator z tłoczonego aluminium.
 -   **Porty Akustyczne i Środowiskowe:**
-  -   **Dolna membrana ePTFE (`Ø10 mm`):** Asymetryczny zawór wyrównujący ciśnienie i przepuszczający parę wodną w dolnym deklu.
-  -   **Górny port akustyczny ePTFE (`Ø10 mm`):** Umieszczony centralnie w osi lewej ścianki bocznej (`175 mm` od dołu / `85 mm` od góry) dokładnie na wysokości górnego mikrofonu Galaxy XCover 5 — zapewnia równomierny nasłuch w sektorze wschodnim i zachodnim przy jednoczesnej ochronie przed szumem czołowego wiatru.
-  -   **Dolna baza USB-C, wnęka LoRa i dławnica PG-13,5 (`Ø22 mm`):** Wycięty krążek `Ø22 mm` z otworu pod łożysko F608 jest osadzony centralnie (`214, 54`) w dolnym deklu jako podstawa pod kątowy adapter USB-C, natomiast otwór dławnicy kablowej `PG-13,5` (IP68) został przesunięty w stronę przedniej ścianki (`cy = 79.5`). Zestaw `XIAO ESP32S3 & Wio-SX1262` osadzono na piance wibroizolacyjnej w lewym dolnym narożniku z anteną prowadzoną wzdłuż lewej ścianki, poza polem widzenia kamer.
+  -   **Dolna membrana ePTFE (`Ø10 mm`):** Asymetryczny zawór wyrównujący ciśnienie i przepuszczający parę wodną w dolnym deklu (`cx = 214, cy = 34` w SVG).
+  -   **Górny port akustyczny ePTFE (`Ø10 mm`):** Umieszczony centralnie w osi szerokości 80 mm lewej ścianki bocznej (`175 mm` od dołu / `85 mm` od góry, `cx = 185, cy = 290` w SVG, na wysokości górnego mikrofonu Galaxy XCover 5 w docelowej orientacji węzła) — zapewnia równomierny nasłuch w sektorze wschodnim i zachodnim przy jednoczesnej ochronie przed szumem czołowego wiatru.
+  -   **Dolna baza USB-C, wnęka LoRa i dławnica PG-13,5 (`Ø22 mm`):** Wycięty krążek `Ø22 mm` z otworu pod łożysko F608 jest osadzony centralnie (`214, 54`) w dolnym deklu jako podstawa pod kątowy adapter USB-C, natomiast otwór dławnicy kablowej `PG-13,5` (IP68) znajduje się pod współrzędnymi `cx = 214, cy = 79.5` (`r = 11 mm` w SVG). Zestaw `XIAO ESP32S3 & Wio-SX1262` osadzono na piance wibroizolacyjnej w lewym dolnym narożniku z anteną prowadzoną wzdłuż lewej ścianki, poza polem widzenia kamer.
 -   **Balast Środka Ciężkości (CoG) i Dolne Zwiesia:** Dolne zwiesia / punkty kotwiczące pod woreczek taktyczny z powerbankiem pozostają zachowane.
 
 </details>
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 4. Assembly & Joining Procedures / Procedury Montażu</h2>
-</div>
+## 🇺🇸 / 🇵🇱 4. Assembly & Joining Procedures / Procedury Montażu
 
 1.  **Edge Preparation:** Remove protective masking along joint interfaces. Degrease all bonding faces with isopropanol (`Dragon IPA Cleaner Spray`) and pre-align perpendicular walls using 24 mm painter's masking tape.
 2.  **Mandatory Offcut Bonding Blocks (6 Top + 6 Bottom):** All 12× laser-cut PMMA squares (`15 × 15 mm` from the heatsink window) are mandatory structural elements. Bond them in sets of **6 on the top lid** and **6 on the bottom lid** (3 evenly spaced along each long edge) using 2-component 5-minute epoxy adhesive (`Dragon Distal`). These blocks increase the epoxy joint surface area and create rigid mechanical seats against which the corner standoffs brace.
@@ -266,29 +247,23 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 4b. 24h Power Budget, Top Mount & Control Software / Bilans Zasilania 24h, Montaż Górny i Oprogramowanie Obsługi</h2>
-</div>
+## 🇺🇸 / 🇵🇱 4b. 24h Power Budget, Top Mount & Control Software / Bilans Zasilania 24h, Montaż Górny i Oprogramowanie Obsługi
 
--   **Measured Load & 24h Budget:** `Galaxy XCover 5` (`3000 mAh`) dropped from `100%` to `26%` over `12 h` (`2220 mAh`, `~185 mA` average), scaling to `4440 mAh` (`~16.4 Wh` @ `3.7 V`) over `24 h` for that profile before continuous LoRa node draw (`XIAO ESP32S3 & Wio-SX1262 Kit`, `Meshtastic` / `MeshCore`) and cold-weather margin.
--   **Top-Plate Holder, `1S6P` Pack & Power Modes:** Mounts the `21700` holder assembly near the top ceiling plate (`strop`) for quick field pack swaps in rotation, sizing `1S6P` packs for 24 h operation with cold-weather margin (`6× Akyga AKY2185` `INR21700-60M 2C`, `3.6 V`, `6000 mAh`, `21.6 Wh`, flat-top without PCM = `36,000 mAh` / `36 Ah` / `129.6 Wh` nominal; compact `21700` SMT/SMD holders per `LoRa MeshCore`). Dedicated option for **continuous/fixed power (generator/mains) or PV charging** (with an optional buffer / 6-bay `XTAR UC6` charger, `5 V / 3 A` USB-C, LCD, `TC-CC-CV`, `0.5 A`/bay for 4–6 cells), while the **optional solid M8 rod + lower rigging for a tactical pouch with a powerbank** remains available for shorter field operations.
--   **Control & Telemetry Software (`BLOX-TAK-RTOS-ALERT` over ADB / WireGuard):** Combines a power and `O-F_ed88` BLE link guard (`dumpsys battery` + `logcat` -> triggers `eas_alert.wav` on low battery or BLE link drop) with multi-target audio capture over `10.0.0.x:5555` via `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`) with thread and `scrcpy` process management.
+-   **Endurance Measurements (`16,000 mAh` Combined Powerbanks -> `12h`) & `1S6P` Parallel 21700 Architecture:** Following recent measurements on combined powerbank capacity of `16,000 mAh` (`4000 mAh` node/LoRa rail and a `12,000 mAh` powerbank supporting `Galaxy XCover 5`), we reached `12h` — driving prototyping toward a `1S6P` configuration (6 parallel 21700 cells on a single series voltage stage: single-cell Li-ion nominal voltage ~3.6–3.7 V with summed capacity of all 6 cells, wired parallel `+` to `+` and `-` to `-`, e.g., `Akyga AKY2185` / `INR21700-60M` 6000 mAh cells in modular 21700 holders) powering the node (24h cell rotation with the capsule mounted next to the top plate, stationary single-site operation beyond `24h` via cell rotation, fixed power, or `PV` on an M8 threaded tube routing a flexible silicone cable for rotation up to `180°`, `XTAR UC6` charger vs. optional solid M8 rod + lower rigging for a tactical pouch with a powerbank on shorter field runs).
+-   **Control & Telemetry Software (`BLOX-TAK-RTOS-ALERT` over ADB / WireGuard):** Combines power and `O-F_ed88` (`ed:89`) BLE link monitoring (`dumpsys battery` + `logcat`, `45 s` poll, `600 s` cooldown, `90 s` grace -> `eas_alert.wav`) with multi-target audio capture over `10.0.0.x:5555` via `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`).
 
 <details>
 <summary>🇵🇱 [Kliknij Trójkąt Po Lewej Stronie Aby Rozwinąć Opis w Języku Polskim]</summary>
 <br>
 
--   **Pomiary i bilans 24h:** `Galaxy XCover 5` (`3000 mAh`) zanotował spadek ze `100%` do `26%` w `12 h` (`2220 mAh`, `~185 mA` średnio), co daje `4440 mAh` (`~16,4 Wh` @ `3,7 V`) na `24 h` samego tego profilu, przed doliczeniem ciągłej pracy węzła LoRa (`XIAO ESP32S3 & Wio-SX1262 Kit`, `Meshtastic` / `MeshCore`) i marginesu na niskie temperatury.
--   **Koszyk przy stropie, pakiet `1S6P` i warianty zasilania:** Montaż koszyka `21700` przy płytce stropowej pozwala na szybką rotacyjną wymianę pakietów w terenie; pakiet `1S6P` jest liczony na 24 h pracy z zapasem na warunki zimowe (`6× Akyga AKY2185` `INR21700-60M 2C`, `3,6 V`, `6000 mAh`, `21,6 Wh`, flat-top bez PCM = `36 000 mAh` / `36 Ah` / `129,6 Wh` nominalnie; koszyki `21700` SMT/SMD wg `LoRa MeshCore`). To opcja dedykowana pod **zasilanie stałe (agregat / sieć) lub ładowanie PV** (z opcjonalnym buforem / ładowarką 6-kanałową `XTAR UC6`, `5 V / 3 A` USB-C, LCD, `TC-CC-CV`, `0,5 A`/kanał przy 4–6 ogniwach), podczas gdy **opcjonalny pełny pręt M8 oraz dolne zwiesia pod woreczek taktyczny z powerbankiem** zostają zachowane do krótszych operacji w terenie.
--   **Oprogramowanie obsługi (`BLOX-TAK-RTOS-ALERT` po ADB / WireGuard):** Łączy strażnika zasilania i linku BLE `O-F_ed88` (`dumpsys battery` + `logcat` -> wyzwalanie `eas_alert.wav` przy niskim stanie baterii lub zaniku linku) z wielopunktowym zrzutem/nasłuchem audio po `10.0.0.x:5555` przez `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`) oraz zarządzaniem wątkami i procesami `scrcpy`.
+-   **Pomiary endurance (`16 000 mAh` z powerbanków -> `12h`) i architektura równoległa `1S6P` (21700):** Po ostatnich pomiarach na zasilaniu z powerbanków o łącznej pojemności `16 000 mAh` (`4000 mAh` na tor węzła/LoRa oraz powerbank `12 000 mAh` wspierający `Galaxy XCover 5`) osiągnęliśmy `12h` — stąd kierunek prototypowania pod układ `1S6P` (6 ogniw 21700 spiętych równolegle na jednym stopniu napięciowym: napięcie pojedynczego ogniwa Li-ion ~3,6–3,7 V i sumowana pojemność wszystkich 6 ogniw, przy połączeniu równoległym `+` do `+` oraz `-` do `-`, m.in. ogniwa `Akyga AKY2185` / `INR21700-60M` 6000 mAh w modułowych koszykach 21700) zasilający węzeł (szybka rotacja ogniw co 24h przy mocowaniu kapsuły obok płytki stropowej, praca stacjonarna w jednym miejscu powyżej `24h` na bazie rotacji ogniw, zasilania stałego lub `PV` na rurce gwintowanej M8 z giętkim przewodem silikonowym pod obrót do `180°`, ładowarka `XTAR UC6` vs opcjonalny pełny pręt M8 z dolnymi zwiesiami pod woreczek taktyczny z powerbankiem na krótsze wyjścia).
+-   **Oprogramowanie obsługi (`BLOX-TAK-RTOS-ALERT` po ADB / WireGuard):** Łączy nadzór zasilania i linku BLE z `O-F_ed88` (`ed:89`) (`dumpsys battery` + `logcat`, odpytywanie `45 s`, cooldown `600 s`, okno `90 s` -> `eas_alert.wav`) z wielopunktowym zrzutem/nasłuchem audio po `10.0.0.x:5555` przez `scrcpy` (`--audio-source=mic`, `opus 32K`, `~14 MB/h` = `336 MB` / `24 h` -> `.mka`).
 
 </details>
 
 ---
 
-<div dir="auto">
-<h2 dir="auto">🇺🇸 / 🇵🇱 5. Raw Vector Data (`.svg`)</h2>
-</div>
+## 🇺🇸 / 🇵🇱 5. Raw Vector Data (`.svg`)
 
 ```svg
 <svg xmlns="http://www.w3.org/2000/svg" width="600mm" height="400mm" viewBox="0 0 600 400">
@@ -375,4 +350,3 @@ Super Source: https://make.net.za/product/mg996r-servo-motor-analog-180-degrees
 
   </g>
 </svg>
-```
